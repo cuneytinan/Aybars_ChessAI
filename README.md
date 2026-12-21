@@ -2,7 +2,7 @@
 
 **English** · [Türkçe](#aybars-türkçe)
 
-▶ **[Play in your browser](https://cuneytinann.github.io/Aybars_ChessAI/)**
+▶ **[Play in your browser](https://cuneytinan.github.io/Aybars_ChessAI/)**
 
 **A chess bot on top of FideLite's rules, in a single 8,269-byte HTML file.**
 
@@ -22,7 +22,7 @@ Aybars is a search engine built on [FideLite](https://www.fidelite.art)'s arbite
 
 ## Try it now
 
-1. Open [cuneytinann.github.io/Aybars_ChessAI](https://cuneytinann.github.io/Aybars_ChessAI/) to play White, or [black.html](https://cuneytinann.github.io/Aybars_ChessAI/black.html) to play Black. You can also download either file and open it locally.
+1. Open [cuneytinan.github.io/Aybars_ChessAI](https://cuneytinan.github.io/Aybars_ChessAI/) to play White, or [black.html](https://cuneytinan.github.io/Aybars_ChessAI/black.html) to play Black. You can also download either file and open it locally.
 2. Click one of your pieces, then one of its lit target squares; Aybars answers in a second or two, and in `black.html` it plays the first move. To promote, pick the piece from the buttons that appear above the board.
 3. The status line shows `M=` (half-moves counted toward the 50-move rule), `R=` (how many times the current position has occurred) and `C!` when the side to move is in check. When the game ends it shows the result code instead: `W#` White mates, `B#` Black mates, `SM` stalemate, `DP` dead position (insufficient material or locked pawns), `3R` threefold repetition, `50` the 50-move rule. Reload the page for a new game.
 
@@ -30,7 +30,7 @@ Any browser from 2020 on will do; the page needs BigInt (Chrome 67+, Firefox 68+
 
 ## The rules: FideLite
 
-Aybars does not write rules of its own. Its rule layer is FideLite's `L2` level, [`builds/L2/L2.html`](https://github.com/cuneytinann/FideLite/blob/main/builds/L2/L2.html), copied verbatim: the five functions that make up the core are identical byte for byte — `C` (the castling rights a square touches), `G` (whether a piece can make a move), `T` (whether a square is attacked), `U` (making a move) and `L` (legality). They give legal moves, castling, en passant, promotion, check, mate and stalemate; on top of them sit the dead-position detector (insufficient material and locked pawns, FIDE 5.2.2) and the repetition and 50-move counters. How each rule is read and applied is documented at **[fidelite.art](https://www.fidelite.art/#rules)**; the rule levels themselves under [`L1` and `L2`](https://www.fidelite.art/#levels).
+Aybars does not write rules of its own. Its rule layer is FideLite's `L2` level, [`builds/L2/L2.html`](https://github.com/cuneytinan/FideLite/blob/main/builds/L2/L2.html), copied verbatim: the five functions that make up the core are identical byte for byte — `C` (the castling rights a square touches), `G` (whether a piece can make a move), `T` (whether a square is attacked), `U` (making a move) and `L` (legality). They give legal moves, castling, en passant, promotion, check, mate and stalemate; on top of them sit the dead-position detector (insufficient material and locked pawns, FIDE 5.2.2) and the repetition and 50-move counters. How each rule is read and applied is documented at **[fidelite.art](https://www.fidelite.art/#rules)**; the rule levels themselves under [`L1` and `L2`](https://www.fidelite.art/#levels).
 
 The rule layer plays and judges the moves made on the board, once per move; it is not on the search path. Where Aybars differs from `L2`:
 
@@ -96,7 +96,7 @@ The scope is a bot on top of an arbiter, not a new engine. The rule layer comes 
 
 | file | size | contents |
 |---|---|---|
-| `index.html` | 8,269 B | game, rules and bot; you play White. The same file as [`L2_aybars_2500.html`](https://github.com/cuneytinann/FideLite/blob/main/builds/special/L2_aybars_2500.html) on fidelite.art |
+| `index.html` | 8,269 B | game, rules and bot; you play White. The same file as [`L2_aybars_2500.html`](https://github.com/cuneytinan/FideLite/blob/main/builds/special/L2_aybars_2500.html) on fidelite.art |
 | `black.html` | 8,267 B | the same with you playing Black: the board turned (`w^7` instead of `w^112`) and the bot's colour `D` set from 0 (Black) to 8 (White) |
 | `LICENSE` | | MIT License |
 
@@ -108,7 +108,7 @@ Aybars is released under the MIT License; see the `LICENSE` file for details.
 
 ## Acknowledgments and credits
 
-- **[FideLite](https://github.com/cuneytinann/FideLite):** the rule layer Aybars is built on; its rules and functions are documented at [fidelite.art](https://www.fidelite.art).
+- **[FideLite](https://github.com/cuneytinan/FideLite):** the rule layer Aybars is built on; its rules and functions are documented at [fidelite.art](https://www.fidelite.art).
 - **Nenad Tomašev, Ulrich Paquet, Demis Hassabis, Vladimir Kramnik,** *Assessing Game Balance with AlphaZero: Exploring Alternative Rule Sets in Chess* (2020): the piece values.
 - **Tomasz Michniewski,** Simplified Evaluation Function ([chessprogramming.org](https://www.chessprogramming.org/Simplified_Evaluation_Function)): the starting point of the piece-square tables.
 - **Alexandru Moșoi, Zurichess:** the `quiet-labeled.epd` positions used for Texel tuning.
@@ -193,7 +193,7 @@ The largest measured steps on the way to the current build. Each row was measure
 
 [English](#aybars) · **Türkçe**
 
-▶ **[Tarayıcıda hemen oyna](https://cuneytinann.github.io/Aybars_ChessAI/)**
+▶ **[Tarayıcıda hemen oyna](https://cuneytinan.github.io/Aybars_ChessAI/)**
 
 **FideLite'ın kurallarının üstünde, 8.269 baytlık tek bir HTML dosyasında bir satranç botu.**
 
@@ -213,7 +213,7 @@ Aybars, [FideLite](https://www.fidelite.art/tr)'ın `L2` kural seviyesindeki hak
 
 ## Hemen dene
 
-1. Beyazla oynamak için [cuneytinann.github.io/Aybars_ChessAI](https://cuneytinann.github.io/Aybars_ChessAI/), siyahla oynamak için [black.html](https://cuneytinann.github.io/Aybars_ChessAI/black.html) adresini aç. İki dosyadan birini indirip yerelde de açabilirsin.
+1. Beyazla oynamak için [cuneytinan.github.io/Aybars_ChessAI](https://cuneytinan.github.io/Aybars_ChessAI/), siyahla oynamak için [black.html](https://cuneytinan.github.io/Aybars_ChessAI/black.html) adresini aç. İki dosyadan birini indirip yerelde de açabilirsin.
 2. Kendi taşlarından birine, sonra yanan hedef karelerinden birine tıkla; Aybars bir iki saniye içinde cevap veriyor, `black.html`'de ilk hamleyi de o yapıyor. Terfi için tahtanın üstünde açılan düğmelerden taşı seç.
 3. Durum satırında `M=` (50 hamle kuralına sayılan yarım hamleler), `R=` (mevcut pozisyonun kaçıncı kez geldiği) ve sırası gelen taraf şahtayken `C!` görünüyor. Oyun bitince yerine sonuç kodu geliyor: `W#` beyaz mat etti, `B#` siyah mat etti, `SM` pat, `DP` ölü pozisyon (yetersiz materyal ya da kilitli piyonlar), `3R` üçlü tekrar, `50` 50 hamle kuralı. Yeni oyun için sayfayı yenile.
 
@@ -221,7 +221,7 @@ Aybars, [FideLite](https://www.fidelite.art/tr)'ın `L2` kural seviyesindeki hak
 
 ## Kurallar: FideLite
 
-Aybars kendi kuralını yazmıyor. Kural katmanı FideLite'ın `L2` seviyesi, [`builds/L2/L2.html`](https://github.com/cuneytinann/FideLite/blob/main/builds/L2/L2.html), olduğu gibi taşınmış: çekirdeği oluşturan beş fonksiyon bayt bayt aynı — `C` (bir karenin dokunduğu rok hakları), `G` (bir taş o hamleyi yapabilir mi), `T` (bir kare saldırı altında mı), `U` (hamleyi yapmak) ve `L` (yasallık). Yasal hamleler, rok, geçerken alma, terfi, şah, mat ve pat bunlardan geliyor; üstlerinde ölü pozisyon dedektörü (yetersiz materyal ve kilitli piyonlar, FIDE 5.2.2) ile tekrar ve 50 hamle sayaçları duruyor. Her kuralın nasıl okunup uygulandığı **[fidelite.art](https://www.fidelite.art/tr#rules)**'ta anlatılıyor; kural seviyelerinin kendisi [`L1` ve `L2`](https://www.fidelite.art/tr#levels) başlığında.
+Aybars kendi kuralını yazmıyor. Kural katmanı FideLite'ın `L2` seviyesi, [`builds/L2/L2.html`](https://github.com/cuneytinan/FideLite/blob/main/builds/L2/L2.html), olduğu gibi taşınmış: çekirdeği oluşturan beş fonksiyon bayt bayt aynı — `C` (bir karenin dokunduğu rok hakları), `G` (bir taş o hamleyi yapabilir mi), `T` (bir kare saldırı altında mı), `U` (hamleyi yapmak) ve `L` (yasallık). Yasal hamleler, rok, geçerken alma, terfi, şah, mat ve pat bunlardan geliyor; üstlerinde ölü pozisyon dedektörü (yetersiz materyal ve kilitli piyonlar, FIDE 5.2.2) ile tekrar ve 50 hamle sayaçları duruyor. Her kuralın nasıl okunup uygulandığı **[fidelite.art](https://www.fidelite.art/tr#rules)**'ta anlatılıyor; kural seviyelerinin kendisi [`L1` ve `L2`](https://www.fidelite.art/tr#levels) başlığında.
 
 Kural katmanı tahtada oynanan hamleleri, hamle başına bir kez, yapıyor ve hükme bağlıyor; arama yolunda değil. Aybars'ın `L2`'den ayrıldığı yerler:
 
@@ -287,7 +287,7 @@ Kapsam bir hakemin üstüne bot, yeni bir motor değil. Kural katmanı FideLite'
 
 | dosya | boyut | içerik |
 |---|---|---|
-| `index.html` | 8.269 B | oyun, kurallar ve bot; sen beyazla oynuyorsun. fidelite.art'taki [`L2_aybars_2500.html`](https://github.com/cuneytinann/FideLite/blob/main/builds/special/L2_aybars_2500.html) ile aynı dosya |
+| `index.html` | 8.269 B | oyun, kurallar ve bot; sen beyazla oynuyorsun. fidelite.art'taki [`L2_aybars_2500.html`](https://github.com/cuneytinan/FideLite/blob/main/builds/special/L2_aybars_2500.html) ile aynı dosya |
 | `black.html` | 8.267 B | sen siyahla oynarken aynısı: tahta çevrilmiş (`w^112` yerine `w^7`) ve botun rengi `D` 0'dan (siyah) 8'e (beyaz) alınmış |
 | `LICENSE` | | MIT Lisansı |
 
@@ -299,7 +299,7 @@ Aybars MIT Lisansı ile yayımlanıyor; ayrıntılar `LICENSE` dosyasında.
 
 ## Teşekkür ve atıf
 
-- **[FideLite](https://github.com/cuneytinann/FideLite):** Aybars'ın üstüne kurulduğu kural katmanı; kuralları ve fonksiyonları [fidelite.art](https://www.fidelite.art/tr)'ta anlatılıyor.
+- **[FideLite](https://github.com/cuneytinan/FideLite):** Aybars'ın üstüne kurulduğu kural katmanı; kuralları ve fonksiyonları [fidelite.art](https://www.fidelite.art/tr)'ta anlatılıyor.
 - **Nenad Tomašev, Ulrich Paquet, Demis Hassabis, Vladimir Kramnik,** *Assessing Game Balance with AlphaZero: Exploring Alternative Rule Sets in Chess* (2020): taş değerleri.
 - **Tomasz Michniewski,** Simplified Evaluation Function ([chessprogramming.org](https://www.chessprogramming.org/Simplified_Evaluation_Function)): taş-kare tablolarının başlangıç noktası.
 - **Alexandru Moșoi, Zurichess:** Texel ayarında kullanılan `quiet-labeled.epd` pozisyonları.
